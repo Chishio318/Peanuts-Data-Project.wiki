@@ -4,15 +4,16 @@ Peanuts Data Project
 +---00_cover
 |           
 +---01_admin
-|   +---00_packages
 |   +---01_master
 |   +---02_preamble
 |   |   +---R
 |   |   \---tex
-|   +---03_function_libraries
-|   \---04_postamble
+|   +---03_postamble
+|   +---functions
+|   +---initialize
+|   \---packages
 |
-+---02_read
++---02_raw
 |   +---breakfast
 |   |   +---data
 |   |   \---docs
